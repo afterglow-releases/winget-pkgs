@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MiracleSupernova.AfterglowCLI
+PackageVersion: "0.3.0"
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: afterglow.exe
+    PortableCommandAlias: afterglow
+Commands:
+  - afterglow
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.0/afterglow_0.3.0_windows_amd64.zip
+    InstallerSha256: "af633a465fccf85aff5579fe37c129da22aaac4ed080560cf76ce96842921c6d"
+  - Architecture: arm64
+    InstallerUrl: https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.0/afterglow_0.3.0_windows_arm64.zip
+    InstallerSha256: "acf4c9db077da81b9c991198b573f52bd6254bedfe799b68bb3bbc0d6aca3d76"
+ManifestType: installer
+ManifestVersion: 1.28.0
